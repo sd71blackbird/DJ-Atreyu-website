@@ -1,0 +1,367 @@
+.special{
+    font-family: 'Dancing Script', cursive;
+}
+
+.cursive-text{
+    font-family: 'Pixelify Sans', monospace;
+}
+
+body {
+    background-image: url('images/background.png');
+    background-color: #333333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 24px;
+    padding-bottom: 24px;
+    color: #000000;
+}
+
+html, body {
+    cursor: url('images/cursor.png') 0 0, auto !important;
+
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+a {
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-shadow: 0 0 30px #8B8000;
+    padding: 8px 16px;
+    display: inline-block;
+
+    position: relative;
+    z-index: 1;
+
+    background: linear-gradient(90deg, #598556, #54CB58);
+    font-size: 24px;
+    margin: 10px;
+    border-radius: 20px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    cursor: url('images/pointer.png') 0 0, auto !important;
+
+    border: 1px solid #FDFD96;
+}
+
+a:link {
+    color: #FDFD96;
+}
+
+a:visited {
+    color: #FDFD96;
+}
+
+a:hover {
+    transform: scale(1.15);
+    cursor: url('images/pointer.png') 0 0, auto !important;
+}
+
+button {
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-shadow: 0 0 30px #8B8000;
+    padding: 8px 16px;
+    display: inline-block;
+
+    position: relative;
+    z-index: 1;
+
+    background: linear-gradient(90deg, #598556, #54CB58);
+    font-size: 24px;
+    margin: 10px;
+    border-radius: 20px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    cursor: url('images/pointer.png') 0 0, auto !important;
+
+    border: 1px solid #FDFD96;
+}
+
+button:hover {
+    transform: scale(1.15);
+    cursor: url('images/pointer.png') 0 0, auto !important;
+
+}
+
+button:active {
+    transform: scale(0.9);
+    cursor: url('images/pointer.png') 0 0, auto !important;
+}
+
+a:active {
+    transform: scale(0.9);
+    cursor: url('images/pointer.png') 0 0, auto !important;
+
+}
+
+#button1 {
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+    font-family: inherit;
+
+    position: relative;
+    z-index: 1;
+
+    background: linear-gradient(90deg, green, #B8860B);
+    font-size: 40px;
+    margin: 0px;
+    border-radius: 20px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    cursor: url('pointer.png') 0 0, auto !important;
+
+    border: 1px solid #B8860B;
+}
+
+#button1:hover {
+    transform: scale(1.05) rotate(3deg);
+
+}
+
+#button1:hover::before {
+    opacity: 50;
+    transform: scale(1.08) translateY(4px);
+}
+
+#button1:active {
+    transform: scale(0.9) rotate(5deg);
+
+}
+
+#button1::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+
+  background: linear-gradient(90deg, green, #B8860B);
+  border-radius: 12px;
+
+  filter: blur(12px);
+  opacity: 0.6;
+
+  z-index: -1;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+div {
+    overflow-wrap: break-word;
+    margin: 4% auto 40px auto;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #000000;
+    max-width: 75%;
+    transition: box-shadow 0.3s ease;
+    background: linear-gradient(-45deg, #555555, #aaaaaa, #555555);
+    padding-right: 24px;
+    padding-left: 24px;
+    overflow: auto;
+}
+
+div:hover {
+    box-shadow: 0 0 30px #000000;
+
+}
+
+.form-rounding {
+    margin: 0px auto;
+    max-width: 300px;
+    background-color: none;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-rounding input,
+.form-rounding button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.form-rounding button:last-child {
+    margin-bottom: 0;
+
+}
+
+.form-inline {
+    display: flex;
+}
+
+h1 {
+    font-size: 50px;
+
+}
+
+p, h1, h2, h3, h4, h5, h6{
+    text-shadow: 0 0 30px #000000;
+
+}
+
+hr {
+    background: linear-gradient(90deg, #598556, #54CB58);
+    width: 70%;
+    height: 7px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: none;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Add this at the absolute bottom of your file --- */
+
+/* 1. This container holds the input and button next to each other */
+.form-row-container {
+    display: flex !important;
+    flex-direction: row !important; /* Force them to be side-by-side */
+    gap: 12px;                      /* Adds clean spacing between them */
+    width: 100%;
+    margin: 15px auto 0 auto;       /* Centers it and spaces it from elements above */
+    border: none !important;        /* Strips out the generic div border */
+    box-shadow: none !important;    /* Strips out the generic div shadow */
+    background: none !important;    /* Strips out the dark background */
+    padding: 0 !important;          /* Clears the generic padding */
+}
+
+/* 2. Tells the input field to cooperatively fill the leftover space */
+.form-row-container input {
+    flex-grow: 1;
+    width: auto !important;         /* Overrides the 100% width bottleneck */
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #B8860B;
+}
+
+/* 3. Cleans up your button sizing so it matches the input height */
+.form-row-container button {
+    width: auto !important;         /* Overrides the 100% width bottleneck */
+    margin: 0 !important;           /* Stops any stray margins from misaligning it */
+}
+
+.thick-vertical-line {
+  width: 7px;
+  height: 80px;
+  background-color: #333333;
+  border-radius: 7px;
+}
+
+.wider {
+    width: 850px;
+}
+
+.rounded-right-border {
+  position: relative; /* Keeps the fake border locked inside this cell */
+  padding-right: 15px; /* Adds space so text doesn't touch your line */
+}
+
+/* Create the fake border line */
+.rounded-right-border::after {
+  content: "";
+  position: absolute;
+  top: 10%;       /* Pulls the line slightly away from the very top */
+  bottom: 10%;    /* Pulls the line slightly away from the bottom */
+  right: 0;       /* Locks it to the right edge */
+  width: 4px;     /* The thickness of your border */
+  background-color: green; /* Your border color */
+
+  /* 🌟 THIS ROUNDS THE BORDER LINE CAPS */
+  border-radius: 2px; /* Set this to exactly half of your width for perfect pill caps */
+}
+
+.rounded-both-borders {
+  position: relative;
+  /* Add padding to both sides so text doesn't hit either line */
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* ⬅️ 1. THE LEFT LINE (Using ::before) */
+.rounded-both-borders::before {
+  content: "";
+  position: absolute;
+  top: 10%;
+  bottom: 10%;
+  left: 0;        /* Lock to the left edge */
+  width: 4px;
+  background-color: green;
+  border-radius: 2px; /* Perfect rounded caps */
+}
+
+/* ➡️ 2. THE RIGHT LINE (Using ::after) */
+.rounded-both-borders::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  bottom: 10%;
+  right: 0;       /* Lock to the right edge */
+  width: 4px;
+  background-color: green;
+  border-radius: 2px; /* Perfect rounded caps */
+}
+
+h3 {
+    text-align: left;
+    font-family: 'Dancing Script', cursive;
+}
+
+img {
+    border-radius: 20px;
+    border: 2px solid #598556;
+    box-shadow: 0 0 10px #598556;
+    transition: box-shadow 0.3s ease;
+}
+
+img:hover {
+    box-shadow: 0 0 30px #598556;
+}
+
+video {
+    border-radius: 20px;
+    border: 2px solid #598556;
+    box-shadow: 0 0 10px #598556;
+    transition: box-shadow 0.3s ease;
+}
+
+video:hover {
+    box-shadow: 0 0 30px #598556;
+}
+
+input {
+    box-shadow: 0 0 10px #598556;
+    transition: box-shadow 0.3s ease;
+}
+
+input:hover {
+    box-shadow: 0 0 30px #598556;
+}
+
+input::placeholder {
+    color: #FDFD96;
+    opacity: 1;
+    font-family: 'Pixelify Sans', monospace;
+}
