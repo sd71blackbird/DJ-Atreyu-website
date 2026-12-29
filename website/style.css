@@ -365,3 +365,13 @@ input::placeholder {
     opacity: 1;
     font-family: 'Pixelify Sans', monospace;
 }
+
+audio {
+    border: 2px solid #000000
+    box-shadow: 0 0 10px #000000;
+    transition: box-shadow 0.3s ease;
+}
+
+audio:hover {
+        box-shadow: 0 0 30px #000000;
+}
